@@ -8,3 +8,4 @@ data/processed/*
 *.zip
 .DS_Store
 "models/random_forest_model.joblib" 
+"models/random_forest_model.joblib" 
