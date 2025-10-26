@@ -7,3 +7,4 @@ data/processed/*
 *.pkl
 *.zip
 .DS_Store
+"models/random_forest_model.joblib" 
